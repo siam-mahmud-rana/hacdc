@@ -1,0 +1,106 @@
+{
+  "hero": {
+    "title": "Give your ideas\n*a powerful voice.*",
+    "typed": [
+      "Empowering young voices.",
+      "Building critical thinkers.",
+      "Inspiring confident speakers.",
+      "Shaping future leaders."
+    ],
+    "primary": {
+      "text": "Discover HACDC ↗",
+      "href": "about.html"
+    },
+    "secondary": {
+      "text": "Explore our history",
+      "href": "history.html"
+    },
+    "images": [
+      "assets/images/carousel-1.jpg",
+      "assets/images/carousel-2.jpg",
+      "assets/images/about.jpg"
+    ]
+  },
+  "features": [
+    {
+      "icon": "✦",
+      "title": "Think critically",
+      "text": "Explore issues, examine evidence and look beyond the obvious."
+    },
+    {
+      "icon": "⌁",
+      "title": "Speak confidently",
+      "text": "Shape clear arguments and communicate them with purpose."
+    },
+    {
+      "icon": "◎",
+      "title": "Grow together",
+      "text": "Learn through collaboration, respectful disagreement and practice."
+    }
+  ],
+  "about": {
+    "label": "About Us",
+    "title": "A club shaped by\n*curiosity.*",
+    "lead": "Where ideas find their voice. Debate is the practice of listening, questioning, researching and building ideas with confidence.",
+    "paragraphs": [
+      "Hatem Ali College Debating Club brings students together around thoughtful discussion and the art of persuasive communication. This website is the club’s home for its story, people, moments and announcements.",
+      "Every club has a story worth preserving. Explore the journey of HACDC, the people who have contributed to it and the moments that continue to shape its identity."
+    ],
+    "checks": [
+      "Think critically",
+      "Speak confidently",
+      "Grow together",
+      "Respectful dialogue"
+    ],
+    "image": "assets/images/about.jpg",
+    "imageAlt": "Learning and discussion",
+    "caption": "Ideas become stronger\nwhen they are shared.",
+    "primary": {
+      "text": "Learn about the club",
+      "href": "about.html"
+    },
+    "secondary": {
+      "text": "Explore our history",
+      "href": "history.html"
+    }
+  },
+  "sections": {
+    "achievements": {
+      "label": "Our Progress",
+      "title": "Achievements &\n*awards.*",
+      "text": "Celebrating verified milestones, competition results and recognition earned by HACDC members.",
+      "linkText": "Explore our journey ↗",
+      "linkHref": "history.html"
+    },
+    "events": {
+      "label": "What’s Next",
+      "title": "Upcoming\n*events.*",
+      "text": "Stay up to date with upcoming debates, workshops, competitions and club activities."
+    },
+    "executives": {
+      "label": "The People Leading Us",
+      "title": "Meet our\n*executive board.*",
+      "linkText": "View full executive board ↗",
+      "linkHref": "executive-members.html"
+    },
+    "gallery": {
+      "label": "HACDC in Frame",
+      "title": "Gallery\n*highlights.*",
+      "linkText": "Explore full gallery ↗",
+      "linkHref": "gallery.html"
+    },
+    "experiences": {
+      "label": "Voices of Our Community",
+      "title": "Member\n*experiences.*",
+      "text": "First-hand reflections from people who have been part of the HACDC journey."
+    }
+  },
+  "cta": {
+    "label": "Be Part of the Conversation",
+    "title": "Have a question or\n*want to connect?*",
+    "button": {
+      "text": "Contact the club ↗",
+      "href": "contact.html"
+    }
+  }
+}

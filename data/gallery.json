@@ -1,0 +1,68 @@
+[
+  {
+    "id": "demo-001",
+    "title": "Demo Orientation Day",
+    "category": "events",
+    "year": "2026",
+    "type": "image",
+    "src": "assets/images/carousel-1.jpg",
+    "thumbnail": "assets/images/carousel-1.jpg",
+    "alt": "Demo Orientation Day (demo image)",
+    "caption": "Demo Orientation Day — demo caption, replace with an approved photo."
+  },
+  {
+    "id": "demo-002",
+    "title": "Demo Practice Round",
+    "category": "competition",
+    "year": "2026",
+    "type": "image",
+    "src": "assets/images/carousel-2.jpg",
+    "thumbnail": "assets/images/carousel-2.jpg",
+    "alt": "Demo Practice Round (demo image)",
+    "caption": "Demo Practice Round — demo caption, replace with an approved photo."
+  },
+  {
+    "id": "demo-003",
+    "title": "Demo Debate Workshop",
+    "category": "workshops",
+    "year": "2026",
+    "type": "image",
+    "src": "assets/images/about.jpg",
+    "thumbnail": "assets/images/about.jpg",
+    "alt": "Demo Debate Workshop (demo image)",
+    "caption": "Demo Debate Workshop — demo caption, replace with an approved photo."
+  },
+  {
+    "id": "demo-004",
+    "title": "Demo Team Meetup",
+    "category": "events",
+    "year": "2025",
+    "type": "image",
+    "src": "assets/images/team-1.jpg",
+    "thumbnail": "assets/images/team-1.jpg",
+    "alt": "Demo Team Meetup (demo image)",
+    "caption": "Demo Team Meetup — demo caption, replace with an approved photo."
+  },
+  {
+    "id": "demo-005",
+    "title": "Demo Final Round",
+    "category": "competition",
+    "year": "2025",
+    "type": "image",
+    "src": "assets/images/team-2.jpg",
+    "thumbnail": "assets/images/team-2.jpg",
+    "alt": "Demo Final Round (demo image)",
+    "caption": "Demo Final Round — demo caption, replace with an approved photo."
+  },
+  {
+    "id": "demo-006",
+    "title": "Demo Training Session",
+    "category": "workshops",
+    "year": "2025",
+    "type": "image",
+    "src": "assets/images/team-3.jpg",
+    "thumbnail": "assets/images/team-3.jpg",
+    "alt": "Demo Training Session (demo image)",
+    "caption": "Demo Training Session — demo caption, replace with an approved photo."
+  }
+]

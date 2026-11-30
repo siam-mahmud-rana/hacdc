@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="Notices | Hatem Ali College Debating Club, Barishal, Bangladesh.">
+  <title>Notices | HACDC</title>
+  <link rel="icon" href="assets/icons/icon-512.webp" type="image/webp">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body data-page="notices">
+  <div class="site-preloader" id="sitePreloader" aria-label="Loading HACDC website"><div class="preloader-inner"><img src="assets/images/hacdc-logo.webp" alt="HACDC"><span class="preloader-wordmark">HACDC</span><span class="preloader-track"><i></i></span><small>PREPARING YOUR EXPERIENCE</small></div></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="navbarMount"></div>
+  <main><section class="page-hero"><div class="page-hero-orb"></div><div class="container page-hero-content"><h1>Notice Board</h1><p>Announcements and important information from Hatem Ali College Debating Club.</p></div></section><section class="section container"><div class="notice-top"><div><span class="eyebrow">STAY INFORMED</span><h2>Latest <em>notices.</em></h2></div><div class="notice-search"><input id="noticeSearch" type="search" placeholder="Search notices…" aria-label="Search notices"></div></div><div class="notice-list" id="noticeList"><div class="loading-state">Loading notices…</div></div><p class="helper-note">Notices are managed through <code>data/notices.json</code>. A client-side password prompt is only a basic privacy barrier, not secure protection for confidential files.</p></section><!-- SECTION: ACCESSIBLE NOTICE PASSWORD MODAL -->
+<div class="modal" id="noticeModal" role="dialog" aria-modal="true" aria-labelledby="noticeModalTitle" aria-describedby="noticeModalDescription" aria-hidden="true" tabindex="-1" inert><div class="modal-backdrop"></div><div class="modal-card glass-panel"><button class="modal-close" type="button" aria-label="Close notice dialog">×</button><span class="eyebrow">PRIVATE NOTICE</span><h3 id="noticeModalTitle">Enter access password</h3><p id="noticeModalDescription">This notice is password-protected.</p><form id="noticeUnlockForm"><input id="noticePassword" type="password" autocomplete="current-password" placeholder="Enter password" required><input id="noticeId" type="hidden"><button class="button button-primary" type="submit">Unlock notice ↗</button><p class="form-feedback" id="noticeFeedback" role="alert"></p></form></div></div>
+<!-- END SECTION: ACCESSIBLE NOTICE PASSWORD MODAL -->
+</main>
+  <div id="footerMount"></div>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

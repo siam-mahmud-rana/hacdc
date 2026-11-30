@@ -1,0 +1,26 @@
+[
+  {
+    "title": "[Demo] Weekly Practice Debate",
+    "description": "Demo entry: an open practice session for all members. Replace with a verified event.",
+    "date": "2026-12-12",
+    "venue": "Demo Venue, Govt. Syed Hatem Ali College"
+  },
+  {
+    "title": "[Demo] Public Speaking Workshop",
+    "description": "Demo entry: a beginner-friendly workshop on structuring arguments and speaking with confidence.",
+    "date": "2027-01-09",
+    "venue": "Demo Venue, Govt. Syed Hatem Ali College"
+  },
+  {
+    "title": "[Demo] Inter-Club Friendly Round",
+    "description": "Demo entry: a friendly debate round with a neighbouring club.",
+    "date": "2027-02-06",
+    "venue": "To be announced"
+  },
+  {
+    "title": "[Demo] Annual Debate Festival",
+    "description": "Demo entry: a flagship event with motions, panels and awards.",
+    "date": "2027-03-20",
+    "venue": "To be announced"
+  }
+]

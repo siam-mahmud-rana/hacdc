@@ -1,0 +1,32 @@
+{
+  "seo": {
+    "title": "History | HACDC"
+  },
+  "hero": {
+    "title": "The History of HACDC",
+    "text": "A living record of the club’s beginnings, milestones and generations of debaters."
+  },
+  "intro": {
+    "label": "A story worth keeping",
+    "title": "From the beginning,\n*forward together.*",
+    "lead": "The history of a debating club is the history of its people, ideas, challenges and achievements.",
+    "text": "We have not inserted unverified dates or events. Add confirmed information to the timeline in data/history.json so that every milestone represents an accurate part of HACDC’s history."
+  },
+  "timeline": [
+    {
+      "label": "Founding",
+      "title": "Establishment of HACDC",
+      "text": "[Add the verified founding year, founders and establishment story.]"
+    },
+    {
+      "label": "Milestones",
+      "title": "Key moments and achievements",
+      "text": "[Add verified competitions, events, awards and important club milestones with dates.]"
+    },
+    {
+      "label": "Today",
+      "title": "A continuing journey",
+      "text": "[Describe the club’s current activities and its plans for the future.]"
+    }
+  ]
+}

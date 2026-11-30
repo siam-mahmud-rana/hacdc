@@ -1,0 +1,10 @@
+[
+  {
+    "id": "demo-notification-001",
+    "title": "[Demo] Welcome to HACDC notifications",
+    "message": "Demo entry: replace this with a real update. Optional fields: link, linkText.",
+    "date": "2026-11-30",
+    "link": "notices.html",
+    "linkText": "Open Notice Board"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "year": 2026,
+    "members": [
+      {
+        "name": "Demo President",
+        "position": "President",
+        "photo": "assets/images/team-1.jpg"
+      },
+      {
+        "name": "Demo Vice President",
+        "position": "Vice President",
+        "photo": "assets/images/team-2.jpg"
+      },
+      {
+        "name": "Demo General Secretary",
+        "position": "General Secretary",
+        "photo": "assets/images/team-3.jpg"
+      },
+      {
+        "name": "Demo Treasurer",
+        "position": "Treasurer",
+        "photo": "assets/images/team-4.jpg"
+      },
+      {
+        "name": "Demo Head of Design",
+        "position": "Head of Design",
+        "photo": "assets/images/team-1.jpg"
+      },
+      {
+        "name": "Demo Head of Training",
+        "position": "Head of Training",
+        "photo": "assets/images/team-2.jpg"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "members": [
+      {
+        "name": "Demo Former President",
+        "position": "President",
+        "photo": "assets/images/team-3.jpg"
+      },
+      {
+        "name": "Demo Former Secretary",
+        "position": "General Secretary",
+        "photo": "assets/images/team-4.jpg"
+      },
+      {
+        "name": "Demo Former Treasurer",
+        "position": "Treasurer",
+        "photo": "assets/images/team-1.jpg"
+      }
+    ]
+  }
+]

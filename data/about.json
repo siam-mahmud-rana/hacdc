@@ -1,0 +1,45 @@
+{
+  "seo": {
+    "title": "About Us | HACDC"
+  },
+  "hero": {
+    "title": "About HACDC",
+    "text": "The people, purpose and principles behind Hatem Ali College Debating Club."
+  },
+  "intro": {
+    "label": "Who we are",
+    "title": "A community built around\n*ideas.*",
+    "lead": "Hatem Ali College Debating Club (HACDC) is a student-focused debating platform associated with Hatem Ali College, Barishal.",
+    "text": "This page is designed to tell the club’s story accurately. Add the club’s verified founding details, mission, vision, activities and achievements in this JSON file before publishing."
+  },
+  "cards": [
+    {
+      "label": "01 / Purpose",
+      "title": "Our Mission",
+      "text": "[Add the club’s officially approved mission statement.]"
+    },
+    {
+      "label": "02 / Direction",
+      "title": "Our Vision",
+      "text": "[Add the club’s officially approved vision statement.]"
+    },
+    {
+      "label": "03 / Principles",
+      "title": "Our Values",
+      "text": "Critical thinking · Respectful dialogue · Research · Integrity · Growth"
+    }
+  ],
+  "journey": {
+    "label": "Our Journey",
+    "title": "Every voice adds\n*to the story.*",
+    "text": "From its beginnings to its present activities, HACDC’s journey is made up of people, learning experiences and shared moments. Visit the history page to explore the timeline.",
+    "link": {
+      "text": "Read the history ↗",
+      "href": "history.html"
+    }
+  },
+  "quote": {
+    "text": "Good debate does not demand that everyone agrees. It creates the space to understand why we think differently.",
+    "label": "The spirit of debate"
+  }
+}

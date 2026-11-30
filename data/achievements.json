@@ -1,0 +1,26 @@
+[
+  {
+    "title": "[Demo] National Championship Title",
+    "description": "Demo entry: replace this with the verified championship record and its details.",
+    "year": "2026",
+    "category": "Competition"
+  },
+  {
+    "title": "[Demo] Best Speaker Recognition",
+    "description": "Demo entry: a sample award card showing how an individual honour appears.",
+    "year": "2026",
+    "category": "Award"
+  },
+  {
+    "title": "[Demo] Regional Tournament Finalist",
+    "description": "Demo entry: a sample result card for a regional competition.",
+    "year": "2025",
+    "category": "Competition"
+  },
+  {
+    "title": "[Demo] Workshop Series Completed",
+    "description": "Demo entry: a sample milestone for club training activities.",
+    "year": "2025",
+    "category": "Milestone"
+  }
+]
