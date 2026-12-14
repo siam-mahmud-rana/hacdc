@@ -1,0 +1,217 @@
+{
+  "defaultLang": "en",
+  "en": {
+    "seo": {
+      "title": "About Us | HACDC",
+      "description": "About Us | Hatem Ali College Debating Club (HACDC), Barishal: our story, achievements and structure."
+    },
+    "hero": {
+      "title": "About HACDC",
+      "text": "Our story, our achievements and the people behind Govt. Syed Hatem Ali College Debating Club."
+    },
+    "sections": [
+      {
+        "id": "who-we-are",
+        "label": "Who we are",
+        "title": "A debating club built on\n*reason and leadership.*",
+        "image": {
+          "src": "assets/images/about.jpg",
+          "alt": "Club members in discussion",
+          "caption": "Ideas grow stronger when they are shared."
+        },
+        "imageSide": "right",
+        "paragraphs": [
+          "Hatem Ali College Debating Club (HACDC) is the official institutional debating organization of Government Syed Hatem Ali College, Barishal, one of the premier educational institutions in southern Bangladesh. Founded on the principles of critical thinking, reasoned discourse, and leadership development, HACDC represents the institution across regional and national competitive debating circuits."
+        ]
+      },
+      {
+        "id": "history",
+        "label": "Our history",
+        "title": "From scattered practice,\n*one organised club.*",
+        "image": {
+          "src": "assets/images/carousel-1.jpg",
+          "alt": "Club members at an event",
+          "caption": "Every generation of debaters adds a chapter."
+        },
+        "imageSide": "left",
+        "paragraphs": [
+          "Although informal debating existed previously, HACDC was formally established as a structured, constitutional organization in November 2025 through the collective efforts of a dedicated group of founding members. Playing pivotal roles in structuring and launching this organized journey were Saif Salahuddin (former General Secretary of Barishal Zilla School Debating Club), who served as the founding Vice President (Higher Secondary / Intermediate Wing) of the first Executive Committee, and Alma Bin Anis, who served as the founding Vice President for the Undergraduate (Honours) Wing, organizing and developing the Honours circuit.",
+          "Since its inception, the club has operated under the direct patronage and guidance of Professor Aktaruzzaman Khan (then Vice Principal and current Principal of Government Syed Hatem Ali College), with Hafizur Rahman serving as the Chief Advisor and Mentor of the Teacher Advisory Panel. Following an extensive recruitment drive, structured training workshops, and internal competitive assessments, the founding Executive Committee was formally announced based on debating merit and organizational commitment."
+        ]
+      },
+      {
+        "id": "achievements",
+        "label": "Achievements",
+        "title": "A record that\n*speaks for itself.*",
+        "image": {
+          "src": "assets/images/carousel-2.jpg",
+          "alt": "A debate round in progress",
+          "caption": "Practice rounds are the heart of the club."
+        },
+        "imageSide": "right",
+        "paragraphs": [
+          "Since its official inception, the Higher Secondary (Intermediate) wing of HACDC has established an undefeated legacy in inter-college competitions, emerging as one of the top debating clubs in Barishal. During its inaugural 2025–2026 session, the club competed with two flagship teams: Hatem Ali College Team A, led by Vice President Saif Salahuddin (alongside First Speaker Hasibur Rahman Raza and Second Speaker Jobayeda Akter Jerin), and Hatem Ali College Team B, led by Shahriar Safin Alam. Transitioning into the 2026–2027 session, HACDC introduced a modern, squad-based naming structure, where the new generation of debaters has seamlessly carried forward the club's undefeated tradition."
+        ],
+        "items": [
+          {
+            "title": "National Champions",
+            "meta": "4th Bakesman International Language League (2026)",
+            "text": "Representing Barishal on the national stage, Hatem Ali College Team A, under the leadership of Saif Salahuddin, defeated Notre Dame College, Dhaka in the grand finale to clinch the National Championship in the HS Bangla Debate segment."
+          },
+          {
+            "title": "Divisional Champions",
+            "meta": "9th UGV-BDA Inter-College Debate Championship 2026",
+            "text": "Led by Saif Salahuddin, Hatem Ali College Team A defeated Jhalakathi Government Mohila College in the final to become Divisional Champions. In the same tournament, Hatem Ali College Team B, led by Shahriar Safin Alam, secured a commendable finish as Semi-Finalists."
+          },
+          {
+            "title": "Inaugural Victory & Landmark Triumphs",
+            "meta": "Alekanda College and Government BM College",
+            "text": "HACDC's official competitive journey began with a decisive victory over the Government Brojomohun (BM) College Intermediate team at the Alekanda College Debate Competition. Later, in a landmark achievement at a friendly tournament hosted by the BM College Economics Debating Club, HACDC's Intermediate squad defeated the undergraduate (Honours) team of Government BM College."
+          },
+          {
+            "title": "Continuing the Legacy",
+            "meta": "Trust University & NDF Divisional Champions",
+            "text": "Carrying the undefeated legacy into the 2026–2027 session, the club's newly released official squad, HACDC Argonauts, clinched its first major title by defeating Government BM College in the final of the divisional debate tournament organized by Trust University Debating Society (TUDS) and NDF. Collectively, HACDC's founding teams and official squads have defeated Government BM College's Intermediate and Honours teams more than four times, maintaining an unbroken winning streak in Higher Secondary inter-college competitions since the club's inception."
+          },
+          {
+            "title": "National Individual & Adjudication Recognition",
+            "meta": "National circuit, Dhaka",
+            "text": "Beyond team championships, HACDC members have earned recognition on the national circuit in Dhaka, serving as Independent Adjudicators and achieving Semi-Final breaks at prestigious national tournaments, further solidifying the club's reputation at the national level."
+          }
+        ]
+      },
+      {
+        "id": "structure",
+        "label": "Where we stand",
+        "title": "Organised, active and\n*growing.*",
+        "imageSide": "left",
+        "paragraphs": [
+          "Recognized as one of the most structured and active debating organizations in Barishal, HACDC regularly organizes orientation programs, workshops, practice sessions, and intra-club tournaments such as the HACDC Freshers Cup. While honoring the regional circuit's strong tradition in Traditional (সনাতনী) debating, the club is currently placing heightened emphasis on Parliamentary formats to expand its footprint in Dhaka-centric and national-level competitions.",
+          "Standing out in the regional circuit, HACDC is the only debating club in Barishal to formally release graded Official Representative Squads following rigorous internal selection rounds. For the 2026–2027 session, the club officially launched 8 teams, including:"
+        ],
+        "chips": [
+          "HACDC Argonauts",
+          "HACDC Dissent",
+          "HACDC Vantage",
+          "HACDC Incept",
+          "HACDC Vanguard",
+          "HACDC Imperium"
+        ],
+        "after": [
+          "Today, while HACDC's Intermediate wing remains an undefeated powerhouse in Barishal, its Honours wing continues to grow rapidly as a formidable force in collegiate debating."
+        ]
+      }
+    ],
+    "quote": {
+      "text": "Good debate does not demand that everyone agrees. It creates the space to understand why we think differently.",
+      "label": "The spirit of debate"
+    }
+  },
+  "bn": {
+    "seo": {
+      "title": "আমাদের সম্পর্কে | HACDC",
+      "description": "আমাদের সম্পর্কে | সরকারি সৈয়দ হাতেম আলী কলেজ ডিবেটিং ক্লাব (HACDC), বরিশাল: আমাদের ইতিহাস, অর্জন ও সাংগঠনিক কাঠামো।"
+    },
+    "hero": {
+      "title": "আমাদের সম্পর্কে",
+      "text": "আমাদের গল্প, অর্জন এবং সরকারি সৈয়দ হাতেম আলী কলেজ ডিবেটিং ক্লাবের পেছনের মানুষগুলো।"
+    },
+    "sections": [
+      {
+        "id": "who-we-are",
+        "label": "আমরা কারা",
+        "title": "যুক্তি ও নেতৃত্বের\n*ভিত্তিতে গড়া ক্লাব।*",
+        "image": {
+          "src": "assets/images/about.jpg",
+          "alt": "আলোচনারত ক্লাব সদস্যরা",
+          "caption": "ভাগ করে নিলে ভাবনা আরও শক্তিশালী হয়।"
+        },
+        "imageSide": "right",
+        "paragraphs": [
+          "সরকারি সৈয়দ হাতেম আলী কলেজ ডিবেটিং ক্লাব (HACDC) দক্ষিণবঙ্গের অন্যতম ঐতিহ্যবাহী বিদ্যাপীঠ সরকারি সৈয়দ হাতেম আলী কলেজ, বরিশাল-এর একটি অফিশিয়াল ও প্রাতিষ্ঠানিক বিতর্ক সংগঠন। যুক্তিবাদী চিন্তাভাবনা, যুক্তিপূর্ণ বক্তব্য এবং নেতৃত্বের বিকাশের মূলমন্ত্র নিয়ে প্রতিষ্ঠিত এই ক্লাবটি আঞ্চলিক ও জাতীয় পর্যায়ের প্রতিযোগিতামূলক বিতর্ক অঙ্গনে কলেজের প্রতিনিধিত্ব করে আসছে।"
+        ]
+      },
+      {
+        "id": "history",
+        "label": "আমাদের ইতিহাস",
+        "title": "বিচ্ছিন্ন চর্চা থেকে\n*একটি সুসংগঠিত ক্লাব।*",
+        "image": {
+          "src": "assets/images/carousel-1.jpg",
+          "alt": "অনুষ্ঠানে ক্লাব সদস্যরা",
+          "caption": "প্রতিটি প্রজন্মের বিতার্কিকরা ক্লাবের ইতিহাসে নতুন অধ্যায় যোগ করে।"
+        },
+        "imageSide": "left",
+        "paragraphs": [
+          "পূর্বে বিচ্ছিন্নভাবে বিতর্ক চর্চা চললেও ২০২৫ সালের নভেম্বর মাসে একদল নিবেদিতপ্রাণ প্রতিষ্ঠাকালীন সদস্যের সম্মিলিত প্রচেষ্টায় HACDC একটি সুসংগঠিত ও গঠনতান্ত্রিক প্রতিষ্ঠান হিসেবে আনুষ্ঠানিকভাবে আত্মপ্রকাশ করে। ক্লাবটির এই সুসংগঠিত যাত্রা শুরু ও কাঠামো গঠনে গুরুত্বপূর্ণ ভূমিকা পালন করেন বরিশাল জিলা স্কুল বিতর্ক ক্লাবের সাবেক সাধারণ সম্পাদক এবং পরবর্তীতে প্রথম কার্যনির্বাহী কমিটির প্রতিষ্ঠাকালীন ভাইস প্রেসিডেন্ট (উচ্চমাধ্যমিক / ইন্টারমিডিয়েট উইং) সাইফ সালাহউদ্দীন, এবং স্নাতক (অনার্স) উইং সুসংগঠিত ও বিকশিত করার ক্ষেত্রে প্রতিষ্ঠাকালীন ভাইস প্রেসিডেন্ট হিসেবে দায়িত্ব পালন করেন আলমা বিন আনিস।",
+          "প্রতিষ্ঠালগ্ন থেকেই ক্লাবটির প্রধান পৃষ্ঠপোষক হিসেবে সার্বিক দিকনির্দেশনা ও অনুপ্রেরণা দিয়ে আসছেন কলেজের তৎকালীন উপাধ্যক্ষ এবং বর্তমান সম্মানিত অধ্যক্ষ প্রফেসর আক্তারুজ্জামান খান। এছাড়া শিক্ষক উপদেষ্টা পরিষদের প্রধান উপদেষ্টা ও মেন্টর হিসেবে ক্লাবটির অগ্রযাত্রায় গুরুত্বপূর্ণ ভূমিকা পালন করছেন হাফিজুর রহমান স্যার। ব্যাপক সদস্য সংগ্রহ অভিযান, কাঠামোগত প্রশিক্ষণ কর্মশালা এবং অভ্যন্তরীণ প্রতিযোগিতামূলক মূল্যায়নের পর বিতর্কের মেধা ও সাংগঠনিক দায়বদ্ধতার ভিত্তিতে ক্লাবটির প্রথম কার্যনির্বাহী পর্ষদ (Executive Committee) আনুষ্ঠানিকভাবে ঘোষণা করা হয়।"
+        ]
+      },
+      {
+        "id": "achievements",
+        "label": "অর্জনসমূহ",
+        "title": "আমাদের অর্জনই\n*আমাদের পরিচয়।*",
+        "image": {
+          "src": "assets/images/carousel-2.jpg",
+          "alt": "চলমান বিতর্ক রাউন্ড",
+          "caption": "অনুশীলন রাউন্ডই ক্লাবের প্রাণ।"
+        },
+        "imageSide": "right",
+        "paragraphs": [
+          "আনুষ্ঠানিক প্রতিষ্ঠার পর থেকে HACDC-এর উচ্চমাধ্যমিক (ইন্টারমিডিয়েট) উইং আন্তঃকলেজ প্রতিযোগিতায় এক অপরাজিত ঐতিহ্য (Undefeated Legacy) গড়ে তুলেছে এবং বরিশালের অন্যতম শীর্ষস্থানীয় বিতর্ক ক্লাব হিসেবে নিজেদের প্রতিষ্ঠিত করেছে। ক্লাবটির উদ্বোধনী ২০২৫–২০২৬ সেশনে দুটি মূল দল নিয়ে প্রতিযোগিতায় অংশগ্রহণ করা হয়—ভাইস প্রেসিডেন্ট সাইফ সালাহউদ্দীন-এর নেতৃত্বে হাতেম আলী কলেজ টিম-এ (সাথে প্রথম বক্তা হাসিবুর রহমান রাজা এবং দ্বিতীয় বক্তা জুবাইদা আক্তার জেরিন) এবং শাহরিয়ার সাফিন আলম-এর নেতৃত্বে হাতেম আলী কলেজ টিম-বি। পরবর্তীতে ২০২৬–২০২৭ সেশনে পদার্পণের সাথে সাথে HACDC স্কোয়াড-ভিত্তিক আধুনিক নামকরণের কাঠামো চালু করে, যেখানে নতুন প্রজন্মের বিতার্কিকরা ক্লাবের সেই অপরাজিত থাকার ধারা নির্বিঘ্নে এগিয়ে নিয়ে চলেছে।"
+        ],
+        "items": [
+          {
+            "title": "জাতীয় চ্যাম্পিয়নশিপ",
+            "meta": "4th Bakesman International Language League (2026)",
+            "text": "জাতীয় পর্যায়ের এই মর্যাদাপূর্ণ আসরে বরিশালের প্রতিনিধিত্ব করে সাইফ সালাহউদ্দীন-এর নেতৃত্বাধীন হাতেম আলী কলেজ টিম-এ গ্র্যান্ড ফাইনালে ঢাকার নটর ডেম কলেজকে পরাজিত করে উচ্চমাধ্যমিক বাংলা বিতর্ক পর্বে জাতীয় চ্যাম্পিয়ন হওয়ার গৌরব অর্জন করে।"
+          },
+          {
+            "title": "বিভাগীয় চ্যাম্পিয়নশিপ",
+            "meta": "৯ম ইউজিভি-বিডিএ আন্তঃকলেজ বিতর্ক চ্যাম্পিয়নশিপ ২০২৬",
+            "text": "সাইফ সালাহউদ্দীন-এর নেতৃত্বে হাতেম আলী কলেজ টিম-এ ফাইনালে ঝালকাঠি সরকারি মহিলা কলেজকে পরাজিত করে বিভাগীয় চ্যাম্পিয়ন হয়। একই প্রতিযোগিতায় শাহরিয়ার সাফিন আলম-এর নেতৃত্বাধীন হাতেম আলী কলেজ টিম-বি সেমিফাইনালিস্ট হওয়ার গৌরব অর্জন করে।"
+          },
+          {
+            "title": "জয়যাত্রার সূচনা ও ঐতিহাসিক বিজয়সমূহ",
+            "meta": "আলেকান্দা কলেজ ও সরকারি ব্রজমোহন (বিএম) কলেজ",
+            "text": "আলেকান্দা কলেজ বিতর্ক প্রতিযোগিতায় সরকারি ব্রজমোহন (বিএম) কলেজের উচ্চমাধ্যমিক দলকে পরাজিত করার মাধ্যমে HACDC-এর আনুষ্ঠানিক প্রতিযোগিতামূলক বিজয়যাত্রা শুরু হয়। পরবর্তীতে বিএম কলেজ অর্থনীতি বিভাগ বিতর্ক ক্লাব আয়োজিত একটি প্রীতি বিতর্ক প্রতিযোগিতায় বিএম কলেজের স্নাতক (অনার্স) দলকে পরাজিত করে HACDC-এর উচ্চমাধ্যমিক দল এক ঐতিহাসিক সাফল্য অর্জন করে।"
+          },
+          {
+            "title": "ঐতিহ্যের ধারাবাহিকতা",
+            "meta": "ট্রাস্ট ইউনিভার্সিটি ও এনডিএফ বিভাগীয় চ্যাম্পিয়ন",
+            "text": "২০২৬–২০২৭ সেশনে ক্লাবের অপরাজিত থাকার ঐতিহ্য অব্যাহত রেখে নবঘোষিত অফিশিয়াল স্কোয়াড HACDC Argonauts ট্রাস্ট ইউনিভার্সিটি ডিবেটিং সোসাইটি (TUDS) ও এনডিএফ আয়োজিত বিভাগীয় বিতর্ক প্রতিযোগিতার ফাইনালে সরকারি ব্রজমোহন (বিএম) কলেজকে পরাজিত করে তাদের প্রথম বড় শিরোপা জয় করে। সব মিলিয়ে HACDC-এর প্রতিষ্ঠাকালীন দল এবং অফিশিয়াল স্কোয়াডগুলো যৌথভাবে সরকারি ব্রজমোহন (বিএম) কলেজের উচ্চমাধ্যমিক ও স্নাতক পর্যায়ের দলগুলোকে চারবারেরও বেশি পরাজিত করেছে এবং ক্লাব প্রতিষ্ঠার পর থেকে উচ্চমাধ্যমিক পর্যায়ের আন্তঃকলেজ প্রতিযোগিতায় এখন পর্যন্ত অপরাজিত থাকার ধারা বজায় রেখেছে।"
+          },
+          {
+            "title": "জাতীয় পর্যায়ে ব্যক্তিগত ও বিচারক স্বীকৃতি",
+            "meta": "ঢাকা কেন্দ্রিক জাতীয় বিতর্ক সার্কিট",
+            "text": "দলীয় চ্যাম্পিয়নশিপের পাশাপাশি HACDC-এর সদস্যরা ঢাকা কেন্দ্রিক জাতীয় বিতর্ক সার্কিটেও সুনাম অর্জন করেছেন। তারা দেশের মর্যাদাপূর্ণ জাতীয় প্রতিযোগিতাগুলোতে ইন্ডিপেন্ডেন্ট অ্যাডজুডিকেটর (Independent Adjudicator) হিসেবে বিচারকার্য পরিচালনা এবং সেমিফাইনাল ব্রেক (Semi-Final Break) অর্জনের কৃতিত্ব দেখিয়েছেন, যা জাতীয় পর্যায়ে ক্লাবটির সুনামকে আরও সুদৃঢ় করেছে।"
+          }
+        ]
+      },
+      {
+        "id": "structure",
+        "label": "কাঠামোগত কার্যক্রম ও বর্তমান অবস্থান",
+        "title": "সুসংগঠিত, সক্রিয় ও\n*ক্রমবর্ধমান।*",
+        "imageSide": "left",
+        "paragraphs": [
+          "বরিশাল অঞ্চলের অন্যতম সুসংগঠিত ও সক্রিয় বিতর্ক সংগঠন হিসেবে স্বীকৃত HACDC নিয়মিত ওরিয়েন্টেশন প্রোগ্রাম, কর্মশালা, অনুশীলন সেশন এবং HACDC Freshers Cup-এর মতো অভ্যন্তরীণ টুর্নামেন্ট আয়োজন করে থাকে। আঞ্চলিক বিতর্ক সার্কিটের সনাতনী (Traditional) বিতর্কের শক্তিশালী ঐতিহ্যকে সমুন্নত রাখার পাশাপাশি ক্লাবটি বর্তমানে ঢাকা কেন্দ্রিক ও জাতীয় পর্যায়ের প্রতিযোগিতাগুলোতে নিজেদের অবস্থান আরও বিস্তৃত করতে সংসদীয় (Parliamentary) বিতর্ক চর্চার ওপর বিশেষ গুরুত্বারোপ করছে।",
+          "আঞ্চলিক বিতর্ক অঙ্গনে অনন্য দৃষ্টান্ত স্থাপন করে HACDC-ই বরিশালের একমাত্র বিতর্ক ক্লাব, যারা কঠোর অভ্যন্তরীণ বাছাই পর্বের মাধ্যমে আনুষ্ঠানিকভাবে গ্রেডভিত্তিক অফিশিয়াল প্রতিনিধি স্কোয়াড (Official Representative Squads) ঘোষণা করে। ২০২৬–২০২৭ সেশনে ক্লাবটি আনুষ্ঠানিকভাবে ৮টি দল উদ্বোধন করেছে—যার মধ্যে উল্লেখযোগ্য:"
+        ],
+        "chips": [
+          "HACDC Argonauts",
+          "HACDC Dissent",
+          "HACDC Vantage",
+          "HACDC Incept",
+          "HACDC Vanguard",
+          "HACDC Imperium"
+        ],
+        "after": [
+          "বর্তমানে HACDC-এর উচ্চমাধ্যমিক (ইন্টারমিডিয়েট) উইং বরিশালে একটি অপরাজিত শক্তি হিসেবে অবস্থান করছে এবং পাশাপাশি এর স্নাতক (অনার্স) উইং-ও কলেজ পর্যায়ের বিতর্কে একটি শক্তিশালী ও উদীয়মান শক্তি হিসেবে দ্রুত বিকশিত হচ্ছে।"
+        ]
+      }
+    ],
+    "quote": {
+      "text": "ভালো বিতর্ক মানে সবাই একমত হওয়া নয়। এটি আমরা কেন ভিন্নভাবে ভাবি, তা বোঝার সুযোগ তৈরি করে।",
+      "label": "বিতর্কের চেতনা"
+    }
+  }
+}

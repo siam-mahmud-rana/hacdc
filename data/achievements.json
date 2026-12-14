@@ -1,0 +1,38 @@
+[
+  {
+    "title": "[Demo] National Championship Title",
+    "date": "2026-10-18",
+    "year": "2026",
+    "category": "Competition",
+    "image": "assets/images/carousel-1.jpg",
+    "description": "Demo entry: replace this with the verified championship record and its details.",
+    "details": "This is a demo description. Replace it with the full, verified story of the achievement: the competition name, the venue, the participating teams and the result.\n\nYou can write several paragraphs here. Each blank line starts a new paragraph in the popup."
+  },
+  {
+    "title": "[Demo] Best Speaker Recognition",
+    "date": "2026-09-05",
+    "year": "2026",
+    "category": "Award",
+    "image": "assets/images/carousel-2.jpg",
+    "description": "Demo entry: a sample award card showing how an individual honour appears.",
+    "details": "This is a demo description for an individual award. Add the name of the speaker, the tournament and the reason for the recognition.\n\nOnly add verified information before publishing."
+  },
+  {
+    "title": "[Demo] Regional Tournament Finalist",
+    "date": "2025-11-22",
+    "year": "2025",
+    "category": "Competition",
+    "image": "assets/images/about.jpg",
+    "description": "Demo entry: a sample result card for a regional competition.",
+    "details": "This is a demo description for a regional tournament result. Add the tournament name, the rounds played and the final standing of the team."
+  },
+  {
+    "title": "[Demo] Workshop Series Completed",
+    "date": "2025-08-14",
+    "year": "2025",
+    "category": "Milestone",
+    "image": "assets/images/team-1.jpg",
+    "description": "Demo entry: a sample milestone for club training activities.",
+    "details": "This is a demo description for a training milestone. Add the topics covered, the trainers and the number of participants."
+  }
+]

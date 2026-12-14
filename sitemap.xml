@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Regenerated at deploy time by scripts/generate-sitemap.mjs (adds every published notice). -->
+  <url><loc>https://hacdc.vercel.app/</loc></url>
+  <url><loc>https://hacdc.vercel.app/about.html</loc></url>
+  <url><loc>https://hacdc.vercel.app/gallery.html</loc></url>
+  <url><loc>https://hacdc.vercel.app/executive-members.html</loc></url>
+  <url><loc>https://hacdc.vercel.app/notices.html</loc></url>
+  <url><loc>https://hacdc.vercel.app/tournament.html</loc></url>
+  <url><loc>https://hacdc.vercel.app/events.html</loc></url>
+  <url><loc>https://hacdc.vercel.app/activities.html</loc></url>
+  <url><loc>https://hacdc.vercel.app/contact.html</loc></url>
+</urlset>

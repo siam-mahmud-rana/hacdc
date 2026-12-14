@@ -1,0 +1,18 @@
+{
+  "name": "Hatem Ali College Debating Club",
+  "short_name": "HACDC",
+  "description": "Official website of Hatem Ali College Debating Club, Barishal.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101b2d",
+  "theme_color": "#101b2d",
+  "icons": [
+    {
+      "src": "assets/icons/icon-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hacdc.vercel.app/sitemap.xml

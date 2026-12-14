@@ -1,0 +1,38 @@
+[
+  {
+    "title": "[Demo] Weekly Practice Debate",
+    "date": "2026-12-12",
+    "category": "Practice",
+    "image": "assets/images/carousel-2.jpg",
+    "description": "Demo entry: an open practice session for all members. Replace with a verified event.",
+    "venue": "Demo Venue, Govt. Syed Hatem Ali College",
+    "details": "This is a demo event description. Add the motion, the format of the session, the start time and who may attend.\n\nEvery blank line starts a new paragraph in the popup."
+  },
+  {
+    "title": "[Demo] Public Speaking Workshop",
+    "date": "2027-01-09",
+    "category": "Workshop",
+    "image": "assets/images/team-2.jpg",
+    "description": "Demo entry: a beginner-friendly workshop on structuring arguments and speaking with confidence.",
+    "venue": "Demo Venue, Govt. Syed Hatem Ali College",
+    "details": "This is a demo workshop description. Add the trainer, the topics, the schedule and how to register."
+  },
+  {
+    "title": "[Demo] Inter-Club Friendly Round",
+    "date": "2027-02-06",
+    "category": "Competition",
+    "image": "assets/images/carousel-1.jpg",
+    "description": "Demo entry: a friendly debate round with a neighbouring club.",
+    "venue": "To be announced",
+    "details": "This is a demo description for a friendly round. Add the opposing club, the motion and the time once confirmed."
+  },
+  {
+    "title": "[Demo] Annual Debate Festival",
+    "date": "2027-03-20",
+    "category": "Festival",
+    "image": "assets/images/about.jpg",
+    "description": "Demo entry: a flagship event with motions, panels and awards.",
+    "venue": "To be announced",
+    "details": "This is a demo description for the annual festival. Add the programme, the guests and the registration details once confirmed."
+  }
+]

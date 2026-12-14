@@ -1,0 +1,99 @@
+{
+  "hero": {
+    "title": "Welcome to\n*Hatem Ali College Debate Club*",
+    "typed": [
+      "Barishal’s Best Debating Club",
+      "Barishal’s No 1 Debating Club"
+    ],
+    "primary": {
+      "text": "Discover HACDC",
+      "href": "about.html"
+    },
+    "secondary": {
+      "text": "Our history",
+      "href": "about.html#history"
+    },
+    "images": [
+      "assets/images/hero-1.jpg",
+      "assets/images/hero-2.jpg",
+      "assets/images/hero-3.jpg"
+    ],
+    "social": [
+      {
+        "platform": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/"
+      },
+      {
+        "platform": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/"
+      },
+      {
+        "platform": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/"
+      },
+      {
+        "platform": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/"
+      }
+    ]
+  },
+  "about": {
+    "label": "About Us",
+    "title": "A club shaped by\n*curiosity.*",
+    "text": "Hatem Ali College Debating Club (HACDC) is a student-focused debating platform associated with Hatem Ali College, Barishal. The club brings students together around thoughtful discussion and the art of persuasive communication. Debate is the practice of listening, questioning, researching and building ideas with confidence, and every member learns to disagree respectfully, think independently and speak with clarity. Through practice rounds, workshops and friendly competitions, members grow together as speakers, thinkers and leaders, and carry that confidence far beyond the debating hall into their studies and their communities.",
+    "previewChars": 380,
+    "image": "assets/images/about-home.jpg",
+    "imageAlt": "Members of the club in discussion",
+    "caption": "Ideas become stronger\nwhen they are shared.",
+    "button": {
+      "text": "Read More",
+      "href": "about.html"
+    }
+  },
+  "sections": {
+    "achievements": {
+      "label": "Our Progress",
+      "title": "Achievements &\n*awards.*",
+      "text": "Celebrating verified milestones, competition results and recognition earned by HACDC members.",
+      "linkText": "View all achievements",
+      "linkHref": "about.html#history",
+      "limit": 6
+    },
+    "events": {
+      "label": "What’s Next",
+      "title": "Upcoming\n*events.*",
+      "text": "Stay up to date with upcoming debates, workshops, competitions and club activities.",
+      "limit": 6
+    },
+    "executives": {
+      "label": "The People Leading Us",
+      "title": "Meet our\n*executive board.*",
+      "linkText": "View full executive board",
+      "linkHref": "executive-members.html"
+    },
+    "gallery": {
+      "label": "HACDC in Frame",
+      "title": "Gallery\n*highlights.*",
+      "linkText": "Explore full gallery",
+      "linkHref": "gallery.html",
+      "limit": 8
+    },
+    "experiences": {
+      "label": "Voices of Our Community",
+      "title": "Member\n*experiences.*",
+      "text": "First-hand reflections from people who have been part of the HACDC journey."
+    }
+  },
+  "cta": {
+    "label": "Be Part of the Conversation",
+    "title": "Have a question or\n*want to connect?*",
+    "button": {
+      "text": "Contact the club",
+      "href": "contact.html"
+    }
+  }
+}

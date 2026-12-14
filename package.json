@@ -1,0 +1,12 @@
+{
+  "name": "hacdc-website",
+  "private": true,
+  "type": "module",
+  "description": "HACDC public website (static). No dependencies: scripts use Node 18+ built-ins only.",
+  "scripts": {
+    "config": "node scripts/build-config.mjs",
+    "sitemap": "node scripts/generate-sitemap.mjs",
+    "build": "node scripts/build-config.mjs && node scripts/generate-sitemap.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}

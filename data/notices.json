@@ -1,0 +1,27 @@
+[
+  {
+    "id": "demo-notice-001",
+    "title": "[Demo] Membership Registration Open",
+    "summary": "Demo entry: registration for new members is now open.",
+    "content": "This is demo notice content. Replace it with the real announcement text.\n\nLeave a blank line between paragraphs and each one is shown as its own paragraph on the notice page.\n\nYou can add a link to a PDF or image with the \"attachment\" field.",
+    "date": "2026-11-25",
+    "category": "General"
+  },
+  {
+    "id": "demo-notice-002",
+    "title": "[Demo] Practice Session Schedule",
+    "summary": "Demo entry: a schedule notice example.",
+    "content": "This is demo notice content showing how a schedule update would look.",
+    "date": "2026-11-20",
+    "category": "Schedule"
+  },
+  {
+    "id": "demo-notice-003",
+    "title": "[Demo] Private Notice (password: demo123)",
+    "summary": "Demo entry: a password-protected notice. Not secure, for demonstration only.",
+    "content": "You unlocked the demo private notice. Never put confidential information here.",
+    "date": "2026-11-15",
+    "category": "Private",
+    "password": "demo123"
+  }
+]
